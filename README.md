@@ -39,7 +39,7 @@ Device telemetry ingestion, database-backed batch records, operator accounts, no
 
 - Sanjay R
 - Tarun E
-- Shasmitha M.B
+- Shashmitha M.B
 - Safrin H
 
 ---
